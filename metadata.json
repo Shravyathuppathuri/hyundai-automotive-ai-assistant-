@@ -1,0 +1,6 @@
+{
+  "name": "Hyundai Automotive AI Assistant",
+  "description": "AI-powered Hyundai automotive consultant with retrieval-augmented generation across official PDF brochures, variant comparisons, and tailored model recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

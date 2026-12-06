@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #f8fafc;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean Markdown Table Styling for Assistant Comparisons */
+.consultant-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.875rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.consultant-markdown thead {
+  background-color: #f1f5f9;
+}
+
+.consultant-markdown th {
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #0f172a;
+  padding: 0.625rem 0.875rem;
+  border-bottom: 1px solid #cbd5e1;
+  border-right: 1px solid #e2e8f0;
+}
+
+.consultant-markdown td {
+  padding: 0.625rem 0.875rem;
+  color: #1e293b;
+  border-bottom: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.consultant-markdown th:last-child,
+.consultant-markdown td:last-child {
+  border-right: none;
+}
+
+.consultant-markdown tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.consultant-markdown tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.consultant-markdown h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #002c5f;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.consultant-markdown h4 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 1rem;
+  margin-bottom: 0.375rem;
+}
+
+.consultant-markdown p {
+  margin-bottom: 0.625rem;
+  line-height: 1.6;
+  color: #1e293b;
+}
+
+.consultant-markdown ul,
+.consultant-markdown ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.25rem;
+  color: #1e293b;
+}
+
+.consultant-markdown ul {
+  list-style-type: disc;
+}
+
+.consultant-markdown ol {
+  list-style-type: decimal;
+}
+
+.consultant-markdown li {
+  margin-bottom: 0.25rem;
+  line-height: 1.55;
+}
+
+.consultant-markdown strong {
+  font-weight: 600;
+  color: #0f172a;
+}
